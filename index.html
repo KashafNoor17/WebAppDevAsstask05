@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Task no 05</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      .contact-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 60px;
+        background: white;
+      }
+      .contact-center {
+        text-align: center;
+      }
+      .contact-center h1 {
+        font-size: 48px;
+        font-weight: bold;
+      }
+      .underline {
+        display: block;
+        width: 140px;
+        height: 3px;
+        background: yellow;
+        margin: 10px auto;
+      }
+      .contact-right .circle {
+        width: 70px;
+        height: 70px;
+        background: yellow;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 26px;
+        cursor: pointer;
+      }
+      .footer {
+        background: #000;
+        color: #fff;
+        padding: 60px;
+        display: flex;
+        gap: 40px;
+        flex-wrap: wrap;
+      }
+
+      .footer-col {
+        flex: 1;
+        min-width: 200px;
+      }
+
+      .footer-col.big h2 {
+        font-size: 36px;
+      }
+
+      .footer-col h4 {
+        margin-bottom: 15px;
+      }
+
+      .footer-col p {
+        font-size: 14px;
+        margin-bottom: 8px;
+        color: #ccc;
+      }
+
+      .footer-col a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        display: inline-block;
+        margin-top: 10px;
+      }
+
+      .follow {
+        margin-top: 25px;
+      }
+
+      .icons {
+        margin-top: 10px;
+        display: flex;
+        gap: 15px;
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="contact-section">
+      <div class="contact-left">
+        <p>HEARD<br />ENOUGH? →</p>
+      </div>
+
+      <div class="contact-center">
+        <h1>Contact us</h1>
+        <span class="underline"></span>
+      </div>
+
+      <div class="contact-right">
+        <div class="circle">→</div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-col big">
+        <h2>The agency<br />for impatient<br />brands ®</h2>
+      </div>
+
+      <div class="footer-col">
+        <h4>LONDON</h4>
+        <p>newbusiness@weareimpero.com</p>
+        <p>+44 20 7998 7571</p>
+        <p>
+          Unit 306, Metropolitan Wharf,<br />
+          70 Wapping Wall, London E1W 3SS
+        </p>
+        <a href="#">SEE ON MAP ↗</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>BUENOS AIRES</h4>
+        <p>buenosaires@weareimpero.com</p>
+        <p>+54 11 6799 7949</p>
+        <p>
+          Cabildeo 1458 1st floor,<br />
+          Buenos Aires
+        </p>
+        <a href="#">SEE ON MAP ↗</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>WANT TO BE THE SMARTEST<br />IN YOUR OFFICE?</h4>
+        <a href="#">SIGN UP FOR OUR NEWSLETTER →</a>
+
+        <h4 class="follow">FOLLOW US</h4>
+        <div class="icons">
+          <span><i class="fa-brands fa-behance"></i></span>
+          <span><i class="fa-brands fa-wordpress"></i></span>
+          <span><i class="fa-brands fa-instagram"></i></span>
+          <span><i class="fa-brands fa-linkedin"></i></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
